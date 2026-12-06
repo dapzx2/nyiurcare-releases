@@ -1,9 +1,9 @@
 {
-  "version_name": "1.1.1",
-  "version_code": 4058,
+  "version_name": "1.1.2",
+  "version_code": 4059,
   "min_supported_version_code": 4000,
   "min_schema_version": 2,
   "is_mandatory": false,
-  "apk_url": "https://raw.githubusercontent.com/dapzx2/nyiurcare-releases/main/apk/NyiurCare-1.1.1.apk",
-  "changelog": "- Perbaikan sinkronisasi cloud di atas 1000 data, isolasi sesi keluar akun, dan keamanan penyimpanan lokal\n- Perbaikan kamera, penyegaran GPS, pemulihan peta setelah kembali online, dan ekspor laporan ke folder Download\n- Penyempurnaan panel admin, paginasi pengguna, mode baca offline, dan tampilan layar sempit"
+  "apk_url": "https://raw.githubusercontent.com/dapzx2/nyiurcare-releases/main/apk/NyiurCare-1.1.2.apk",
+  "changelog": "- Ukuran unduhan APK jauh lebih ringan karena pemangkasan pustaka arsitektur tak terpakai\n- Pembersihan otomatis APK bekas pembaruan, model AI lama, dan sisa foto tak terpakai tanpa menghapus riwayat\n- Cache peta offline dan foto admin dipindah ke direktori cache dengan batas ukuran otomatis agar penyimpanan ponsel tetap hemat"
 }
